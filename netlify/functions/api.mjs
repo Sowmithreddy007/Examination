@@ -15,8 +15,7 @@ import {
   getViolationsForAttempt,
 } from './lib/storage.mjs';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const API_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 function getAdminPin() {
   return String(process.env.ADMIN_PIN || '2468');
@@ -28,7 +27,7 @@ function getMaxViolations() {
 
 function resolvePapersDir() {
   const candidates = [
-    path.join(__dirname, 'papers'),
+    path.join(API_DIR, 'papers'),
     path.resolve(process.cwd(), 'netlify', 'functions', 'papers'),
   ];
   for (const dir of candidates) {

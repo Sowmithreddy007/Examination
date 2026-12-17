@@ -2,8 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const STORAGE_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 // Dual storage adapter:
 // 1. Production (Netlify) or when SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY are set -> Supabase Postgres REST API
@@ -15,11 +14,11 @@ function hasSupabaseConfig() {
 
 async function supabaseFetch(endpoint, options = {}) {
   const baseUrl = process.env.SUPABASE_URL.replace(/\/+$/, '');
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY.trim();
   const headers = {
     apikey: key,
-    Authorization: `Bearer ${key}`,
     'Content-Type': 'application/json',
+    ...(key.startsWith('eyJ') ? { Authorization: `Bearer ${key}` } : {}),
     ...(options.headers || {}),
   };
   const res = await fetch(`${baseUrl}/rest/v1/${endpoint}`, {
@@ -34,7 +33,7 @@ async function supabaseFetch(endpoint, options = {}) {
 }
 
 // Local JSON fallback for instant offline preview before pasting Supabase keys
-const LOCAL_DB_PATH = path.resolve(__dirname, '..', '..', '..', 'data', 'local-db.json');
+const LOCAL_DB_PATH = path.resolve(STORAGE_DIR, '..', '..', '..', 'data', 'local-db.json');
 
 function readLocalDb() {
   try {
