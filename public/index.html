@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>60-Day Exam Marathon — CBT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- ==================== VIEW 1: STUDENT HOME ==================== -->
+    <section id="view-home" class="view active">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title">60-DAY EXAM MARATHON</span>
+          <span class="brand-sub">TS EAMCET &amp; JEE MAINS CBT</span>
+        </div>
+        <button id="btn-open-admin" class="btn btn-ghost">Coach Panel</button>
+      </header>
+
+      <main class="container">
+        <div class="hero-strip">
+          <div>
+            <h1>Daily Mock Schedule</h1>
+            <p class="muted">Alternating shifts: <strong>09:00–12:00</strong> (odd days) &middot; <strong>14:00–17:00</strong> (even days). Mandatory fullscreen &amp; integrity lock active.</p>
+          </div>
+          <div class="clock-pill" id="live-ist-clock">--:-- IST</div>
+        </div>
+
+        <div id="papers-list" class="papers-grid">
+          <div class="loading-box">Loading scheduled exams…</div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW 2: PRE-EXAM BRIEFING ==================== -->
+    <section id="view-briefing" class="view">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title">PRE-EXAM CHECK</span>
+        </div>
+        <button id="btn-briefing-back" class="btn btn-ghost">← Back</button>
+      </header>
+
+      <main class="container narrow">
+        <div class="card briefing-card">
+          <div class="tag-row">
+            <span id="brief-day-tag" class="pill pill-dark">DAY 01</span>
+            <span id="brief-type-tag" class="pill">TS EAMCET</span>
+            <span id="brief-shift-tag" class="pill">09:00–12:00</span>
+          </div>
+          <h1 id="brief-title">Loading…</h1>
+          <div class="meta-grid" id="brief-meta"></div>
+
+          <div class="divider"></div>
+
+          <div class="field-group">
+            <label for="input-student-name">Candidate Name</label>
+            <input id="input-student-name" type="text" placeholder="Enter your name" maxlength="50" autocomplete="off" />
+          </div>
+
+          <div class="rules-box">
+            <h3>Strict Exam Hall Rules</h3>
+            <ul>
+              <li><strong>Mandatory Fullscreen:</strong> The test runs exclusively in fullscreen mode.</li>
+              <li><strong>Zero Tab Switching:</strong> Switching tabs, minimizing, clicking another window, or exiting fullscreen logs a timestamped <strong>Violation Strike</strong> to the Coach Panel.</li>
+              <li><strong>3-Strike Auto-Submit:</strong> Reaching <strong>3 strikes</strong> immediately submits your paper.</li>
+              <li><strong>Locked Controls:</strong> Right-click, copy, paste, and text selection are disabled.</li>
+              <li><strong>Honest Guess Tag:</strong> Use the <em>Mark as Guess</em> toggle when you are guessing so accuracy tracking stays real.</li>
+            </ul>
+          </div>
+
+          <div class="briefing-actions">
+            <button id="btn-begin-exam" class="btn btn-primary btn-lg">Enter Fullscreen &amp; Start Exam</button>
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW 3: EXAM HALL (LOCKED CBT) ==================== -->
+    <section id="view-exam" class="view exam-mode">
+      <header class="exam-header">
+        <div class="exam-header-left">
+          <span id="exam-paper-title" class="exam-title">Day 1</span>
+          <div id="exam-subject-tabs" class="subject-tabs"></div>
+        </div>
+        <div class="exam-header-right">
+          <span id="exam-strike-badge" class="strike-badge">Strikes: 0 / 3</span>
+          <span id="exam-timer" class="timer-badge">60:00</span>
+          <button id="btn-submit-exam" class="btn btn-danger">Submit Test</button>
+        </div>
+      </header>
+
+      <div class="exam-body">
+        <main class="question-pane">
+          <div class="q-meta-bar">
+            <div class="q-meta-left">
+              <span id="q-number-label" class="q-num">Question 1 of 60</span>
+              <span id="q-chapter-label" class="pill">Chapter</span>
+            </div>
+            <div class="q-meta-right">
+              <span id="q-stopwatch" class="mono muted">00:00</span>
+            </div>
+          </div>
+
+          <div id="q-stem" class="q-stem"></div>
+
+          <div id="q-options" class="options-list"></div>
+
+          <footer class="q-action-bar">
+            <div class="q-action-left">
+              <button id="btn-prev" class="btn btn-ghost">← Prev</button>
+              <button id="btn-clear" class="btn btn-ghost">Clear</button>
+              <button id="btn-mark-review" class="btn btn-outline">Mark for Review</button>
+              <button id="btn-toggle-guess" class="btn btn-guess" title="Tag this answer as a guess">Tag: Sure</button>
+            </div>
+            <div class="q-action-right">
+              <button id="btn-save-next" class="btn btn-primary">Save &amp; Next →</button>
+            </div>
+          </footer>
+        </main>
+
+        <aside class="palette-pane">
+          <div class="palette-header">
+            <h3>Question Palette</h3>
+            <span id="palette-subject-name" class="muted">All</span>
+          </div>
+          <div id="palette-grid" class="palette-grid"></div>
+          <div class="palette-legend">
+            <div><span class="leg-dot answered"></span> Answered (<strong id="cnt-answered">0</strong>)</div>
+            <div><span class="leg-dot marked"></span> Marked (<strong id="cnt-marked">0</strong>)</div>
+            <div><span class="leg-dot unanswered"></span> Visited, Unanswered (<strong id="cnt-unanswered">0</strong>)</div>
+            <div><span class="leg-dot notvisited"></span> Not Visited (<strong id="cnt-notvisited">0</strong>)</div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- VIOLATION LOCK OVERLAY -->
+      <div id="violation-overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div class="strike-pill" id="overlay-strike-pill">STRIKE 1 OF 3</div>
+          <h2>Exam Integrity Lock Triggered</h2>
+          <p id="overlay-reason">Tab switch or fullscreen exit detected. This incident has been timestamped and logged to the Coach Panel.</p>
+          <p class="muted small">Reaching 3 strikes will automatically submit your exam.</p>
+          <button id="btn-resume-fullscreen" class="btn btn-primary btn-lg">Re-Enter Fullscreen &amp; Resume</button>
+        </div>
+      </div>
+
+      <!-- SUBMIT CONFIRM MODAL -->
+      <div id="submit-modal" class="overlay hidden">
+        <div class="overlay-card">
+          <h2>Submit Exam Now?</h2>
+          <div id="submit-summary-stats" class="meta-grid"></div>
+          <p class="muted small">Once submitted, you will see your score and right/wrong count. Detailed solutions remain locked in the Coach Panel.</p>
+          <div class="modal-actions">
+            <button id="btn-cancel-submit" class="btn btn-ghost">Resume Exam</button>
+            <button id="btn-confirm-submit" class="btn btn-danger">Confirm Submit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: STUDENT RESULT (NO SOLUTIONS) ==================== -->
+    <section id="view-result" class="view">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title">EXAM SUBMITTED</span>
+        </div>
+        <button id="btn-result-home" class="btn btn-ghost">Back to Schedule</button>
+      </header>
+
+      <main class="container narrow">
+        <div class="card result-card">
+          <div id="res-autosubmit-banner" class="alert-banner hidden"></div>
+          <p id="res-paper-title" class="muted">Day 1</p>
+          <div class="score-hero">
+            <div class="score-big"><span id="res-score">0</span><span class="score-max"> / <span id="res-max">60</span></span></div>
+            <div class="score-sub" id="res-time">Time taken: 00:00</div>
+          </div>
+
+          <div class="kpi-row">
+            <div class="kpi kpi-green">
+              <span class="kpi-val" id="res-right">0</span>
+              <span class="kpi-lbl">Right</span>
+            </div>
+            <div class="kpi kpi-red">
+              <span class="kpi-val" id="res-wrong">0</span>
+              <span class="kpi-lbl">Wrong</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" id="res-unattempted">0</span>
+              <span class="kpi-lbl">Unattempted</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" id="res-violations">0</span>
+              <span class="kpi-lbl">Strikes</span>
+            </div>
+          </div>
+
+          <h3>Subject Breakdown</h3>
+          <table class="data-table" id="res-subject-table">
+            <thead>
+              <tr><th>Subject</th><th>Right</th><th>Wrong</th><th>Unattempted</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+
+          <h3>Question Status (Right / Wrong)</h3>
+          <div id="res-outcomes-grid" class="outcomes-grid"></div>
+
+          <div class="lock-notice">
+            Detailed solutions, answer keys, and mistake analysis are locked in the <strong>Coach Panel</strong>.
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW 5: ADMIN / COACH PANEL (4-DIGIT PIN) ==================== -->
+    <section id="view-admin" class="view">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span class="brand-title">COACH PANEL</span>
+          <span id="admin-storage-badge" class="pill">DB</span>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-admin-refresh" class="btn btn-ghost hidden">Refresh</button>
+          <button id="btn-admin-lock" class="btn btn-ghost hidden">Lock</button>
+          <button id="btn-admin-back" class="btn btn-ghost">← Student View</button>
+        </div>
+      </header>
+
+      <main class="container">
+        <!-- PIN GATE -->
+        <div id="admin-pin-gate" class="card pin-card">
+          <h2>Enter 4-Digit Coach PIN</h2>
+          <p class="muted">Protected access to full analytics, Level 0/1 breakdown, violation logs, and answer solutions.</p>
+          <form id="admin-pin-form" class="pin-form">
+            <input id="input-admin-pin" type="password" inputmode="numeric" maxlength="8" placeholder="••••" autocomplete="off" required />
+            <button type="submit" class="btn btn-primary">Unlock</button>
+          </form>
+          <p id="admin-pin-error" class="error-text hidden">Invalid PIN. Try again.</p>
+        </div>
+
+        <!-- ADMIN DASHBOARD -->
+        <div id="admin-dashboard" class="hidden">
+          <div id="admin-list-view">
+            <div class="section-head">
+              <h2>All Marathon Attempts</h2>
+              <span id="admin-attempts-count" class="muted">0 attempts</span>
+            </div>
+            <div class="card table-wrap">
+              <table class="data-table" id="admin-attempts-table">
+                <thead>
+                  <tr>
+                    <th>Day / Paper</th>
+                    <th>Student</th>
+                    <th>Shift &amp; Time</th>
+                    <th>Score</th>
+                    <th>True / Lucky</th>
+                    <th>Sim Mains</th>
+                    <th>Strikes</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- ATTEMPT DEEP DIVE -->
+          <div id="admin-detail-view" class="hidden">
+            <div class="section-head">
+              <button id="btn-detail-back" class="btn btn-ghost">← All Attempts</button>
+              <div class="topbar-actions">
+                <button id="btn-copy-wrong-solutions" class="btn btn-primary">Copy Wrong Solutions (Share)</button>
+              </div>
+            </div>
+
+            <div id="admin-detail-header" class="card"></div>
+
+            <div class="two-col">
+              <div class="card">
+                <h3>Level 0 vs. Level 1 Accuracy</h3>
+                <div id="admin-level-stats"></div>
+              </div>
+              <div class="card">
+                <h3>Violation Log</h3>
+                <div id="admin-violation-log"></div>
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="card">
+                <h3>Chapter Breakdown</h3>
+                <table class="data-table" id="admin-chapter-table">
+                  <thead>
+                    <tr><th>Chapter</th><th>Right</th><th>Wrong</th><th>Skip</th><th>Avg Time</th></tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+              <div class="card">
+                <h3>Top Time Sinks (Missed / Skipped)</h3>
+                <table class="data-table" id="admin-timesinks-table">
+                  <thead>
+                    <tr><th>Q#</th><th>Chapter</th><th>Lvl</th><th>Status</th><th>Time</th></tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="section-head">
+                <h3>Question-by-Question Review &amp; Solutions</h3>
+                <div class="filter-pills" id="admin-review-filters">
+                  <button class="pill-btn active" data-filter="all">All</button>
+                  <button class="pill-btn" data-filter="wrong">Wrong</button>
+                  <button class="pill-btn" data-filter="guessed">Guessed</button>
+                  <button class="pill-btn" data-filter="unattempted">Unattempted</button>
+                  <button class="pill-btn" data-filter="level1">Level 1 Only</button>
+                </div>
+              </div>
+              <div id="admin-questions-review" class="review-list"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
