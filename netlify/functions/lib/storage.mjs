@@ -13,7 +13,7 @@ function hasSupabaseConfig() {
 }
 
 async function supabaseFetch(endpoint, options = {}) {
-  const baseUrl = process.env.SUPABASE_URL.replace(/\/+$/, '');
+  const baseUrl = new URL(process.env.SUPABASE_URL.trim()).origin;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY.trim();
   const headers = {
     apikey: key,
