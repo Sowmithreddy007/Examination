@@ -1,0 +1,991 @@
+{
+  "id": "day-02",
+  "day": 2,
+  "title": "Day 02 — PYQ Pattern Drill (65% L0 · 35% L1)",
+  "examType": "TS EAMCET",
+  "shiftRecommended": "Afternoon (14:00–17:00 IST)",
+  "durationMinutes": 60,
+  "marking": {
+    "correct": 1,
+    "wrong": 0
+  },
+  "chapters": {
+    "Chemistry": [
+      "Atomic Structure",
+      "Chemical Bonding",
+      "Periodic Classification"
+    ],
+    "Physics": [
+      "Laws of Motion",
+      "Work, Energy & Power",
+      "Gravitation"
+    ],
+    "Maths": [
+      "Trigonometry",
+      "Complex Numbers",
+      "Circles"
+    ]
+  },
+  "questions": [
+    {
+      "qNo": 1,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "level": 0,
+      "text": "The total number of radial nodes in a $3p$ orbital is:",
+      "options": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": 2,
+      "formula": "Radial nodes $= n - l - 1$",
+      "solution": "For $3p$, $n = 3$ and $l = 1$. Radial nodes $= 3 - 1 - 1 = 1$."
+    },
+    {
+      "qNo": 2,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "level": 0,
+      "text": "Which of the following sets of quantum numbers $(n, l, m, s)$ is <strong>NOT</strong> permissible for an electron in an atom?",
+      "options": [
+        "$(2, 1, 0, -\\frac{1}{2})$",
+        "$(3, 3, -1, +\\frac{1}{2})$",
+        "$(4, 0, 0, -\\frac{1}{2})$",
+        "$(3, 2, -2, +\\frac{1}{2})$"
+      ],
+      "answer": 1,
+      "formula": "$l$ can only take values from $0$ to $n - 1$",
+      "solution": "For $n = 3$, the maximum value of $l$ is $n - 1 = 2$. Hence $(3, 3, -1, +\\frac{1}{2})$ is not possible."
+    },
+    {
+      "qNo": 3,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "level": 0,
+      "text": "According to de Broglie's equation, if a proton and an $\\alpha$-particle move with the same velocity, the ratio of their de Broglie wavelengths $\\lambda_p : \\lambda_\\alpha$ is:",
+      "options": [
+        "$1 : 4$",
+        "$2 : 1$",
+        "$1 : 2$",
+        "$4 : 1$"
+      ],
+      "answer": 3,
+      "formula": "$\\lambda = \\frac{h}{mv} \\implies \\lambda \\propto \\frac{1}{m}$ (at constant $v$)",
+      "solution": "Since $m_\\alpha = 4 m_p$ and $v$ is the same, $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\frac{m_\\alpha}{m_p} = 4 : 1$."
+    },
+    {
+      "qNo": 4,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "level": 0,
+      "text": "The number of unpaired electrons in the ground state of a $\\text{Fe}^{2+}$ ion ($Z = 26$) is:",
+      "options": [
+        "$2$",
+        "$5$",
+        "$6$",
+        "$4$"
+      ],
+      "answer": 3,
+      "formula": "$\\text{Fe}^{2+}: [\\text{Ar}]\\,3d^6$ (remove $4s^2$ first)",
+      "solution": "$\\text{Fe} = [\\text{Ar}]3d^6 4s^2 \\implies \\text{Fe}^{2+} = [\\text{Ar}]3d^6$. By Hund's rule, $3d^6$ has $4$ unpaired electrons."
+    },
+    {
+      "qNo": 5,
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "level": 1,
+      "text": "The ionization energy of $\\text{H}$ atom is $13.6\\text{ eV}$. The energy required to excite an electron in $\\text{He}^+$ ($Z = 2$) from the ground state ($n = 1$) to the first excited state ($n = 2$) is:",
+      "options": [
+        "$54.4\\text{ eV}$",
+        "$40.8\\text{ eV}$",
+        "$10.2\\text{ eV}$",
+        "$20.4\\text{ eV}$"
+      ],
+      "answer": 1,
+      "formula": "$\\Delta E = 13.6\\,Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ eV}$",
+      "solution": "$\\Delta E = 13.6 \\times 2^2 \\left(1 - \\frac{1}{4}\\right) = 54.4 \\times \\frac{3}{4} = 40.8\\text{ eV}$. ($10.2\\text{ eV}$ is for $\\text{H}$, $54.4\\text{ eV}$ is full ionization of $\\text{He}^+$.)"
+    },
+    {
+      "qNo": 6,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "level": 0,
+      "text": "Match <strong>List-I (Molecule)</strong> with <strong>List-II (Shape)</strong>:<br><strong>List-I:</strong> (i) $\\text{SF}_6$, (ii) $\\text{PCl}_5$, (iii) $\\text{NH}_3$, (iv) $\\text{BeCl}_2$<br><strong>List-II:</strong> (a) Linear, (b) Pyramidal, (c) Trigonal bipyramidal, (d) Octahedral",
+      "options": [
+        "(i)-(d), (ii)-(b), (iii)-(c), (iv)-(a)",
+        "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+        "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+        "(i)-(a), (ii)-(c), (iii)-(b), (iv)-(d)"
+      ],
+      "answer": 1,
+      "formula": "VSEPR geometries: $sp^3d^2$ octahedral, $sp^3d$ TBP, $sp^3$ (1 LP) pyramidal, $sp$ linear",
+      "solution": "$\\text{SF}_6$ is octahedral (d), $\\text{PCl}_5$ is trigonal bipyramidal (c), $\\text{NH}_3$ is pyramidal (b), $\\text{BeCl}_2$ is linear (a)."
+    },
+    {
+      "qNo": 7,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "level": 0,
+      "text": "The number of lone pairs of electrons on the central Xenon atom in $\\text{XeF}_4$ is:",
+      "options": [
+        "$3$",
+        "$1$",
+        "$0$",
+        "$2$"
+      ],
+      "answer": 3,
+      "formula": "Lone pairs $= \\frac{1}{2}(\\text{Valence } e^- - \\text{Bonding } e^-)$",
+      "solution": "Xe has $8$ valence electrons; $4$ form bonds with F, leaving $4$ electrons $= 2$ lone pairs (square planar)."
+    },
+    {
+      "qNo": 8,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "level": 0,
+      "text": "Which of the following statements regarding $\\text{H}_2\\text{O}$ and $\\text{NH}_3$ is <strong>INCORRECT</strong>?",
+      "options": [
+        "Both molecules are polar with non-zero dipole moments",
+        "$\\text{H}_2\\text{O}$ has 1 lone pair while $\\text{NH}_3$ has 2 lone pairs on the central atom",
+        "Both have $sp^3$ hybridization on the central atom",
+        "The bond angle in $\\text{H}_2\\text{O}$ ($104.5^\\circ$) is smaller than in $\\text{NH}_3$ ($107^\\circ$)"
+      ],
+      "answer": 1,
+      "formula": "Lone pairs: $\\text{H}_2\\text{O}$ has $2$ LP; $\\text{NH}_3$ has $1$ LP",
+      "solution": "It is reversed: $\\text{H}_2\\text{O}$ has $2$ lone pairs and $\\text{NH}_3$ has $1$ lone pair. Hence that statement is incorrect."
+    },
+    {
+      "qNo": 9,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "level": 0,
+      "text": "Among the following species, which one is <strong>paramagnetic</strong> according to Molecular Orbital Theory?",
+      "options": [
+        "$\\text{CO}$",
+        "$\\text{O}_2$",
+        "$\\text{CN}^-$",
+        "$\\text{N}_2$"
+      ],
+      "answer": 1,
+      "formula": "$\\text{O}_2$ ($16e^-$) has 2 unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$",
+      "solution": "$\\text{N}_2$, $\\text{CO}$, and $\\text{CN}^-$ are $14e^-$ diamagnetic species; $\\text{O}_2$ has 2 unpaired antibonding electrons and is paramagnetic."
+    },
+    {
+      "qNo": 10,
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "level": 1,
+      "text": "The correct decreasing order of bond order among $\\text{O}_2^+$, $\\text{O}_2$, $\\text{O}_2^-$, and $\\text{O}_2^{2-}$ is:",
+      "options": [
+        "$\\text{O}_2^{2-} > \\text{O}_2^- > \\text{O}_2 > \\text{O}_2^+$",
+        "$\\text{O}_2^+ > \\text{O}_2^- > \\text{O}_2 > \\text{O}_2^{2-}$",
+        "$\\text{O}_2 > \\text{O}_2^+ > \\text{O}_2^- > \\text{O}_2^{2-}$",
+        "$\\text{O}_2^+ > \\text{O}_2 > \\text{O}_2^- > \\text{O}_2^{2-}$"
+      ],
+      "answer": 3,
+      "formula": "Adding $e^-$ to $\\pi^*$ decreases BO by $0.5$; removing increases BO by $0.5$",
+      "solution": "Bond orders: $\\text{O}_2^+ = 2.5$, $\\text{O}_2 = 2.0$, $\\text{O}_2^- = 1.5$, $\\text{O}_2^{2-} = 1.0$."
+    },
+    {
+      "qNo": 11,
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "level": 0,
+      "text": "Which of the following elements has the <strong>most negative</strong> electron gain enthalpy?",
+      "options": [
+        "$\\text{Cl}$",
+        "$\\text{Br}$",
+        "$\\text{I}$",
+        "$\\text{F}$"
+      ],
+      "answer": 0,
+      "formula": "Halogen electron gain enthalpy exception: $\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$",
+      "solution": "Due to small size and strong inter-electronic repulsion in $2p$ of $\\text{F}$, Chlorine ($\\text{Cl}$) has the most negative electron gain enthalpy."
+    },
+    {
+      "qNo": 12,
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "level": 0,
+      "text": "Among the isoelectronic species $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^-, \\text{Na}^+$, the species with the <strong>smallest</strong> ionic radius is:",
+      "options": [
+        "$\\text{F}^-$",
+        "$\\text{Na}^+$",
+        "$\\text{O}^{2-}$",
+        "$\\text{N}^{3-}$"
+      ],
+      "answer": 1,
+      "formula": "For isoelectronic species, ionic radius $\\propto \\frac{1}{Z}$",
+      "solution": "All have $10$ electrons. $\\text{Na}^+$ has the highest nuclear charge ($Z = 11$), pulling electrons closest, so it has the smallest radius."
+    },
+    {
+      "qNo": 13,
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "level": 0,
+      "text": "Which of the following oxides is <strong>amphoteric</strong> in nature?",
+      "options": [
+        "$\\text{Al}_2\\text{O}_3$",
+        "$\\text{CO}$",
+        "$\\text{SO}_3$",
+        "$\\text{Na}_2\\text{O}$"
+      ],
+      "answer": 0,
+      "formula": "$\\text{Al}_2\\text{O}_3, \\text{ZnO}, \\text{BeO}$ are amphoteric oxides",
+      "solution": "$\\text{Na}_2\\text{O}$ is basic, $\\text{SO}_3$ is acidic, $\\text{CO}$ is neutral, and $\\text{Al}_2\\text{O}_3$ is amphoteric."
+    },
+    {
+      "qNo": 14,
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "level": 1,
+      "text": "<strong>Assertion (A):</strong> The first ionization enthalpy of Nitrogen ($\\text{N}$) is greater than that of Oxygen ($\\text{O}$).<br><strong>Reason (R):</strong> Nitrogen has a stable half-filled $2p^3$ electronic configuration.",
+      "options": [
+        "(A) is false, but (R) is true",
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+        "(A) is true, but (R) is false",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+      ],
+      "answer": 1,
+      "formula": "Half-filled $2p^3$ stability gives $\\text{IE}_1(\\text{N}) > \\text{IE}_1(\\text{O})$",
+      "solution": "Both statements are true and the extra stability of the half-filled $2p^3$ subshell in Nitrogen directly explains why $\\text{IE}_1(\\text{N}) > \\text{IE}_1(\\text{O})$."
+    },
+    {
+      "qNo": 15,
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "level": 1,
+      "text": "Match <strong>List-I (Property)</strong> with <strong>List-II (Element with highest value in Period 2/Halogens)</strong>:<br><strong>List-I:</strong> (i) Highest electronegativity, (ii) Most negative electron gain enthalpy, (iii) Highest $\\text{IE}_1$ in Period 2, (iv) Diagonal relationship with $\\text{Mg}$<br><strong>List-II:</strong> (a) $\\text{Li}$, (b) $\\text{Ne}$, (c) $\\text{Cl}$, (d) $\\text{F}$",
+      "options": [
+        "(i)-(d), (ii)-(c), (iii)-(a), (iv)-(b)",
+        "(i)-(c), (ii)-(d), (iii)-(b), (iv)-(a)",
+        "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+        "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)"
+      ],
+      "answer": 2,
+      "formula": "EN max: $\\text{F}$; EGE max: $\\text{Cl}$; $\\text{IE}_1$ max in Period 2: $\\text{Ne}$; $\\text{Li}$ diagonal to $\\text{Mg}$",
+      "solution": "(i) $\\text{F}$ (d), (ii) $\\text{Cl}$ (c), (iii) $\\text{Ne}$ (b), (iv) $\\text{Li}$ (a)."
+    },
+    {
+      "qNo": 16,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "level": 0,
+      "text": "A person of mass $60\\text{ kg}$ stands on a weighing machine inside a lift accelerating <strong>upwards</strong> at $2\\text{ m/s}^2$. Taking $g = 10\\text{ m/s}^2$, the reading of the weighing machine is:",
+      "options": [
+        "$480\\text{ N}$",
+        "$720\\text{ N}$",
+        "$120\\text{ N}$",
+        "$600\\text{ N}$"
+      ],
+      "answer": 1,
+      "formula": "Apparent weight going up: $N = m(g + a)$",
+      "solution": "$N = 60(10 + 2) = 720\\text{ N}$. ($480\\text{ N}$ is the downward-acceleration trap $m(g-a)$.)"
+    },
+    {
+      "qNo": 17,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "level": 0,
+      "text": "A cricket ball of mass $0.15\\text{ kg}$ moving at $20\\text{ m/s}$ is brought to rest by a player in $0.1\\text{ s}$. The average force exerted by the player's hands is:",
+      "options": [
+        "$60\\text{ N}$",
+        "$15\\text{ N}$",
+        "$30\\text{ N}$",
+        "$3\\text{ N}$"
+      ],
+      "answer": 2,
+      "formula": "$F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t} = \\frac{m(v - u)}{\\Delta t}$",
+      "solution": "$|F_{\\text{avg}}| = \\frac{0.15 \\times 20}{0.1} = \\frac{3}{0.1} = 30\\text{ N}$."
+    },
+    {
+      "qNo": 18,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "level": 0,
+      "text": "A block of mass $10\\text{ kg}$ slides on a rough horizontal surface with coefficient of kinetic friction $\\mu_k = 0.2$ ($g = 10\\text{ m/s}^2$). The horizontal force required to keep it moving with <strong>constant velocity</strong> is:",
+      "options": [
+        "$100\\text{ N}$",
+        "$10\\text{ N}$",
+        "$50\\text{ N}$",
+        "$20\\text{ N}$"
+      ],
+      "answer": 3,
+      "formula": "Constant velocity $\\implies F = f_k = \\mu_k mg$",
+      "solution": "$F = 0.2 \\times 10 \\times 10 = 20\\text{ N}$."
+    },
+    {
+      "qNo": 19,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "level": 1,
+      "text": "Two blocks of masses $4\\text{ kg}$ and $6\\text{ kg}$ connected by a light string are pulled on a smooth horizontal floor by a force of $30\\text{ N}$ applied to the $6\\text{ kg}$ block. The <strong>tension $T$ in the string</strong> between them is:",
+      "options": [
+        "$12\\text{ N}$",
+        "$3\\text{ N}$",
+        "$18\\text{ N}$",
+        "$30\\text{ N}$"
+      ],
+      "answer": 0,
+      "formula": "$a = \\frac{F}{m_1 + m_2}$, $T = m_1 a$",
+      "solution": "System acceleration $a = \\frac{30}{4 + 6} = 3\\text{ m/s}^2$. Tension pulls the $4\\text{ kg}$ block: $T = 4 \\times 3 = 12\\text{ N}$. ($3$ is the bait acceleration value!)"
+    },
+    {
+      "qNo": 20,
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "level": 1,
+      "text": "Two masses $3\\text{ kg}$ and $5\\text{ kg}$ are suspended from the ends of a light inextensible string passing over a frictionless pulley ($g = 10\\text{ m/s}^2$). The acceleration of the system is:",
+      "options": [
+        "$1.25\\text{ m/s}^2$",
+        "$5.0\\text{ m/s}^2$",
+        "$2.5\\text{ m/s}^2$",
+        "$4.0\\text{ m/s}^2$"
+      ],
+      "answer": 2,
+      "formula": "Atwood machine: $a = \\frac{m_2 - m_1}{m_2 + m_1} g$",
+      "solution": "$a = \\frac{5 - 3}{5 + 3} \\times 10 = \\frac{2}{8} \\times 10 = 2.5\\text{ m/s}^2$."
+    },
+    {
+      "qNo": 21,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "level": 0,
+      "text": "A force $\\vec{F} = (3\\hat{i} + 4\\hat{j})\\text{ N}$ displaces a particle by $\\vec{s} = (2\\hat{i} - \\hat{j})\\text{ m}$. The work done by the force is:",
+      "options": [
+        "$2\\text{ J}$",
+        "$10\\text{ J}$",
+        "$6\\text{ J}$",
+        "$-2\\text{ J}$"
+      ],
+      "answer": 0,
+      "formula": "$W = \\vec{F} \\cdot \\vec{s} = F_x s_x + F_y s_y$",
+      "solution": "$W = (3)(2) + (4)(-1) = 6 - 4 = 2\\text{ J}$."
+    },
+    {
+      "qNo": 22,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "level": 0,
+      "text": "If the linear momentum of a body is <strong>doubled</strong>, its kinetic energy becomes:",
+      "options": [
+        "$2$ times",
+        "$\\sqrt{2}$ times",
+        "Half",
+        "$4$ times"
+      ],
+      "answer": 3,
+      "formula": "$K = \\frac{p^2}{2m} \\implies K \\propto p^2$",
+      "solution": "Since $K \\propto p^2$, doubling $p$ makes $K$ equal to $2^2 = 4$ times."
+    },
+    {
+      "qNo": 23,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "level": 0,
+      "text": "A spring of force constant $k = 200\\text{ N/m}$ is stretched by $0.1\\text{ m}$. The elastic potential energy stored in the spring is:",
+      "options": [
+        "$20\\text{ J}$",
+        "$10\\text{ J}$",
+        "$2\\text{ J}$",
+        "$1\\text{ J}$"
+      ],
+      "answer": 3,
+      "formula": "$U = \\frac{1}{2}kx^2$",
+      "solution": "$U = \\frac{1}{2}(200)(0.1)^2 = 100 \\times 0.01 = 1\\text{ J}$."
+    },
+    {
+      "qNo": 24,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "level": 0,
+      "text": "An engine exerts a constant force of $500\\text{ N}$ to move a car at a steady speed of $20\\text{ m/s}$. The power developed by the engine is:",
+      "options": [
+        "$10\\text{ kW}$",
+        "$25\\text{ W}$",
+        "$100\\text{ kW}$",
+        "$1\\text{ kW}$"
+      ],
+      "answer": 0,
+      "formula": "$P = F \\cdot v$",
+      "solution": "$P = 500 \\times 20 = 10000\\text{ W} = 10\\text{ kW}$."
+    },
+    {
+      "qNo": 25,
+      "subject": "Physics",
+      "chapter": "Work, Energy & Power",
+      "level": 1,
+      "text": "A body of mass $2\\text{ kg}$ initially moving at $4\\text{ m/s}$ is accelerated to $6\\text{ m/s}$. The net work done on the body is:",
+      "options": [
+        "$36\\text{ J}$",
+        "$20\\text{ J}$",
+        "$52\\text{ J}$",
+        "$4\\text{ J}$"
+      ],
+      "answer": 1,
+      "formula": "Work-Energy Theorem: $W = \\frac{1}{2}m(v^2 - u^2)$",
+      "solution": "$W = \\frac{1}{2}(2)(6^2 - 4^2) = 36 - 16 = 20\\text{ J}$. ($4\\text{ J}$ is the trap $\\frac{1}{2}m(v-u)^2$.)"
+    },
+    {
+      "qNo": 26,
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "level": 0,
+      "text": "The escape velocity from the surface of the Earth is $v_e \\approx 11.2\\text{ km/s}$. The orbital velocity $v_o$ of a satellite revolving very close to the Earth's surface is related to $v_e$ by:",
+      "options": [
+        "$v_e = 2 v_o$",
+        "$v_e = v_o$",
+        "$v_o = \\sqrt{2}\\,v_e$",
+        "$v_e = \\sqrt{2}\\,v_o$"
+      ],
+      "answer": 3,
+      "formula": "$v_e = \\sqrt{2gR}$ and $v_o = \\sqrt{gR} \\implies v_e = \\sqrt{2}\\,v_o$",
+      "solution": "Escape velocity is $\\sqrt{2}$ times the near-surface orbital velocity: $v_e = \\sqrt{2}\\,v_o$."
+    },
+    {
+      "qNo": 27,
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "level": 0,
+      "text": "The value of acceleration due to gravity $g$ at the <strong>centre of the Earth</strong> is:",
+      "options": [
+        "$9.8\\text{ m/s}^2$",
+        "$0$",
+        "$4.9\\text{ m/s}^2$",
+        "$\\infty$"
+      ],
+      "answer": 1,
+      "formula": "$g_d = g\\left(1 - \\frac{d}{R}\\right)$",
+      "solution": "At the centre, $d = R \\implies g_d = g(1 - 1) = 0$."
+    },
+    {
+      "qNo": 28,
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "level": 0,
+      "text": "According to Kepler's Third Law, if the orbital radius of a planet around the Sun becomes $4$ times, its time period of revolution becomes:",
+      "options": [
+        "$8$ times",
+        "$2$ times",
+        "$4$ times",
+        "$16$ times"
+      ],
+      "answer": 0,
+      "formula": "$T^2 \\propto R^3 \\implies T \\propto R^{3/2}$",
+      "solution": "$\\frac{T_2}{T_1} = 4^{3/2} = (\\sqrt{4})^3 = 2^3 = 8$ times."
+    },
+    {
+      "qNo": 29,
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "level": 1,
+      "text": "At what height $h$ above the Earth's surface (of radius $R$, with $h \\ll R$) is the value of $g$ equal to its value at a depth $d = 40\\text{ km}$ below the surface?",
+      "options": [
+        "$10\\text{ km}$",
+        "$40\\text{ km}$",
+        "$80\\text{ km}$",
+        "$20\\text{ km}$"
+      ],
+      "answer": 3,
+      "formula": "$g_h = g\\left(1 - \\frac{2h}{R}\\right)$ and $g_d = g\\left(1 - \\frac{d}{R}\\right) \\implies d = 2h$",
+      "solution": "Equating $g_h = g_d$ gives $\\frac{2h}{R} = \\frac{d}{R} \\implies h = \\frac{d}{2} = \\frac{40}{2} = 20\\text{ km}$. ($80\\text{ km}$ is the classic $2d$ trap!)"
+    },
+    {
+      "qNo": 30,
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "level": 1,
+      "text": "The gravitational field intensity inside a uniform thin hollow spherical shell of mass $M$ and radius $R$ is:",
+      "options": [
+        "$-\\frac{GM}{R}$",
+        "$0$",
+        "$\\frac{GM}{2R^2}$",
+        "$\\frac{GM}{R^2}$"
+      ],
+      "answer": 1,
+      "formula": "Inside a hollow spherical shell, $E = 0$ and $V = -\\frac{GM}{R}$ (constant)",
+      "solution": "By Gauss's law for gravitation, enclosed mass is zero inside the shell, so gravitational field $E = 0$ everywhere inside. ($-\\frac{GM}{R}$ is the potential trap!)"
+    },
+    {
+      "qNo": 31,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "The value of $\\sin 15^\\circ$ is:",
+      "options": [
+        "$\\frac{1}{2\\sqrt{2}}$",
+        "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
+        "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$",
+        "$\\frac{\\sqrt{3} - 1}{2}$"
+      ],
+      "answer": 2,
+      "formula": "$\\sin(45^\\circ - 30^\\circ) = \\sin 45^\\circ\\cos 30^\\circ - \\cos 45^\\circ\\sin 30^\\circ$",
+      "solution": "$\\sin 15^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} - \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+    },
+    {
+      "qNo": 32,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "If $\\tan\\theta = \\frac{3}{4}$ and $\\theta$ is in the first quadrant, then $\\sin 2\\theta$ is equal to:",
+      "options": [
+        "$\\frac{24}{25}$",
+        "$\\frac{7}{25}$",
+        "$\\frac{12}{25}$",
+        "$\\frac{6}{5}$"
+      ],
+      "answer": 0,
+      "formula": "$\\sin 2\\theta = \\frac{2\\tan\\theta}{1 + \\tan^2\\theta}$",
+      "solution": "$\\sin 2\\theta = \\frac{2(3/4)}{1 + 9/16} = \\frac{3/2}{25/16} = \\frac{24}{25}$."
+    },
+    {
+      "qNo": 33,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "The maximum value of $3\\sin\\theta + 4\\cos\\theta + 5$ is:",
+      "options": [
+        "$7$",
+        "$12$",
+        "$5$",
+        "$10$"
+      ],
+      "answer": 3,
+      "formula": "$\\max(a\\sin\\theta + b\\cos\\theta + c) = c + \\sqrt{a^2 + b^2}$",
+      "solution": "$\\sqrt{3^2 + 4^2} = 5$, so maximum value $= 5 + 5 = 10$. ($5$ is the trap if you forget $+5$!)"
+    },
+    {
+      "qNo": 34,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "The period of the function $f(x) = \\sin(3x)$ is:",
+      "options": [
+        "$6\\pi$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{2\\pi}{3}$",
+        "$2\\pi$"
+      ],
+      "answer": 2,
+      "formula": "Period of $\\sin(kx)$ is $\\frac{2\\pi}{|k|}$",
+      "solution": "Here $k = 3$, so the period is $\\frac{2\\pi}{3}$."
+    },
+    {
+      "qNo": 35,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "The value of $\\cos 20^\\circ \\cos 40^\\circ - \\sin 20^\\circ \\sin 40^\\circ$ is:",
+      "options": [
+        "$1$",
+        "$\\frac{\\sqrt{3}}{2}$",
+        "$0$",
+        "$\\frac{1}{2}$"
+      ],
+      "answer": 3,
+      "formula": "$\\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B$",
+      "solution": "Expression $= \\cos(20^\\circ + 40^\\circ) = \\cos 60^\\circ = \\frac{1}{2}$."
+    },
+    {
+      "qNo": 36,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 0,
+      "text": "The value of $\\tan 1^\\circ \\cdot \\tan 2^\\circ \\cdot \\tan 3^\\circ \\cdots \\tan 89^\\circ$ is:",
+      "options": [
+        "$1$",
+        "$0$",
+        "$\\infty$",
+        "$\\frac{1}{2}$"
+      ],
+      "answer": 0,
+      "formula": "$\\tan\\theta \\cdot \\tan(90^\\circ - \\theta) = 1$",
+      "solution": "Pairing $(\\tan 1^\\circ \\tan 89^\\circ)(\\tan 2^\\circ \\tan 88^\\circ)\\cdots \\tan 45^\\circ = 1 \\cdot 1 \\cdots 1 = 1$."
+    },
+    {
+      "qNo": 37,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 1,
+      "text": "If $A + B = 45^\\circ$, then the value of $(1 + \\tan A)(1 + \\tan B)$ is:",
+      "options": [
+        "$\\sqrt{2}$",
+        "$4$",
+        "$2$",
+        "$1$"
+      ],
+      "answer": 2,
+      "formula": "$A + B = 45^\\circ \\implies \\tan A + \\tan B + \\tan A\\tan B = 1$",
+      "solution": "$\\tan(A+B) = 1 \\implies \\tan A + \\tan B = 1 - \\tan A\\tan B \\implies (1+\\tan A)(1+\\tan B) = 1 + 1 = 2$."
+    },
+    {
+      "qNo": 38,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 1,
+      "text": "The value of $\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ$ is:",
+      "options": [
+        "$\\frac{3}{8}$",
+        "$\\frac{1}{8}$",
+        "$\\frac{\\sqrt{3}}{8}$",
+        "$\\frac{\\sqrt{3}}{4}$"
+      ],
+      "answer": 2,
+      "formula": "$\\sin\\theta\\sin(60^\\circ - \\theta)\\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta$",
+      "solution": "Put $\\theta = 20^\\circ$: $\\frac{1}{4}\\sin 60^\\circ = \\frac{1}{4}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{8}$."
+    },
+    {
+      "qNo": 39,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 1,
+      "text": "The number of solutions of $\\sin x = \\frac{1}{2}$ in the interval $[0, 2\\pi]$ is:",
+      "options": [
+        "$3$",
+        "$2$",
+        "$4$",
+        "$1$"
+      ],
+      "answer": 1,
+      "formula": "$\\sin x > 0$ in Quadrants I and II",
+      "solution": "In $[0, 2\\pi]$, $x = \\frac{\\pi}{6}$ and $x = \\frac{5\\pi}{6}$, giving $2$ solutions."
+    },
+    {
+      "qNo": 40,
+      "subject": "Maths",
+      "chapter": "Trigonometry",
+      "level": 1,
+      "text": "If $\\sin\\theta + \\csc\\theta = 2$, then the value of $\\sin^5\\theta + \\csc^5\\theta$ is:",
+      "options": [
+        "$2$",
+        "$5$",
+        "$10$",
+        "$32$"
+      ],
+      "answer": 0,
+      "formula": "$x + \\frac{1}{x} = 2 \\implies x = 1$",
+      "solution": "$\\sin\\theta + \\frac{1}{\\sin\\theta} = 2 \\implies \\sin\\theta = 1$. Thus $\\sin^5\\theta + \\csc^5\\theta = 1^5 + 1^5 = 2$."
+    },
+    {
+      "qNo": 41,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "The modulus of the complex number $z = 3 - 4i$ is:",
+      "options": [
+        "$25$",
+        "$7$",
+        "$5$",
+        "$1$"
+      ],
+      "answer": 2,
+      "formula": "$|a + ib| = \\sqrt{a^2 + b^2}$",
+      "solution": "$|3 - 4i| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$."
+    },
+    {
+      "qNo": 42,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "The value of $i^{25}$ (where $i = \\sqrt{-1}$) is:",
+      "options": [
+        "$-i$",
+        "$1$",
+        "$-1$",
+        "$i$"
+      ],
+      "answer": 3,
+      "formula": "$i^{4k + r} = i^r$",
+      "solution": "$25 = 4(6) + 1 \\implies i^{25} = i^1 = i$."
+    },
+    {
+      "qNo": 43,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "The multiplicative inverse of $z = 1 + 2i$ is:",
+      "options": [
+        "$\\frac{1 - 2i}{5}$",
+        "$\\frac{1 - 2i}{3}$",
+        "$\\frac{1 + 2i}{5}$",
+        "$1 - 2i$"
+      ],
+      "answer": 0,
+      "formula": "$z^{-1} = \\frac{\\bar{z}}{|z|^2}$",
+      "solution": "$z^{-1} = \\frac{1 - 2i}{1^2 + 2^2} = \\frac{1 - 2i}{5}$."
+    },
+    {
+      "qNo": 44,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "The principal <strong>amplitude</strong> (argument) of $z = -1 + i$ is:",
+      "options": [
+        "$-\\frac{\\pi}{4}$",
+        "$-\\frac{3\\pi}{4}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{3\\pi}{4}$"
+      ],
+      "answer": 3,
+      "formula": "In Quadrant II ($x < 0, y > 0$), $\\text{Amp}(z) = \\pi - \\tan^{-1}\\left|\\frac{y}{x}\\right|$",
+      "solution": "$z = -1 + i$ lies in Quadrant II, so $\\text{Amp}(z) = \\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}$. ($-\\frac{\\pi}{4}$ is the Quadrant IV trap!)"
+    },
+    {
+      "qNo": 45,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "If $\\omega$ is a complex cube root of unity, then $(1 + \\omega - \\omega^2)^3$ equals:",
+      "options": [
+        "$-8$",
+        "$1$",
+        "$8$",
+        "$0$"
+      ],
+      "answer": 0,
+      "formula": "$1 + \\omega + \\omega^2 = 0$ and $\\omega^3 = 1$",
+      "solution": "$1 + \\omega = -\\omega^2$, so $(1 + \\omega - \\omega^2)^3 = (-2\\omega^2)^3 = -8\\omega^6 = -8(1)^2 = -8$."
+    },
+    {
+      "qNo": 46,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 0,
+      "text": "The value of $i + i^2 + i^3 + i^4$ is:",
+      "options": [
+        "$i$",
+        "$1$",
+        "$-1$",
+        "$0$"
+      ],
+      "answer": 3,
+      "formula": "Sum of any 4 consecutive powers of $i$ is $0$",
+      "solution": "$i - 1 - i + 1 = 0$."
+    },
+    {
+      "qNo": 47,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 1,
+      "text": "The value of $\\left(\\frac{1 + i}{1 - i}\\right)^4$ is:",
+      "options": [
+        "$1$",
+        "$-i$",
+        "$i$",
+        "$-1$"
+      ],
+      "answer": 0,
+      "formula": "$\\frac{1 + i}{1 - i} = i$",
+      "solution": "$\\frac{1 + i}{1 - i} = \\frac{(1+i)^2}{1+1} = \\frac{2i}{2} = i$. Hence $i^4 = 1$."
+    },
+    {
+      "qNo": 48,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 1,
+      "text": "The value of $(1 + i)^8$ is:",
+      "options": [
+        "$16$",
+        "$16i$",
+        "$8$",
+        "$-16$"
+      ],
+      "answer": 0,
+      "formula": "$(1 + i)^2 = 2i$",
+      "solution": "$(1 + i)^8 = ((1 + i)^2)^4 = (2i)^4 = 16 i^4 = 16$."
+    },
+    {
+      "qNo": 49,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 1,
+      "text": "The locus of the complex number $z$ satisfying $|z - 2| = |z + 2|$ in the Argand plane is:",
+      "options": [
+        "A circle of radius $2$",
+        "The real axis",
+        "The imaginary axis",
+        "The line $x = 2$"
+      ],
+      "answer": 2,
+      "formula": "$|z - z_1| = |z - z_2|$ is the perpendicular bisector of $z_1$ and $z_2$",
+      "solution": "The perpendicular bisector of $(2, 0)$ and $(-2, 0)$ is the line $x = 0$, i.e., the imaginary axis."
+    },
+    {
+      "qNo": 50,
+      "subject": "Maths",
+      "chapter": "Complex Numbers",
+      "level": 1,
+      "text": "If $z = \\cos\\theta + i\\sin\\theta$, then the value of $z + \\frac{1}{z}$ is:",
+      "options": [
+        "$2\\sin\\theta$",
+        "$2\\cos\\theta$",
+        "$\\cos 2\\theta$",
+        "$2i\\sin\\theta$"
+      ],
+      "answer": 1,
+      "formula": "By De Moivre's theorem, $z^{-1} = \\cos\\theta - i\\sin\\theta$",
+      "solution": "$z + \\frac{1}{z} = (\\cos\\theta + i\\sin\\theta) + (\\cos\\theta - i\\sin\\theta) = 2\\cos\\theta$."
+    },
+    {
+      "qNo": 51,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The centre of the circle $x^2 + y^2 - 6x + 8y - 11 = 0$ is:",
+      "options": [
+        "$(6, -8)$",
+        "$(-3, 4)$",
+        "$(3, -4)$",
+        "$(-6, 8)$"
+      ],
+      "answer": 2,
+      "formula": "For $x^2 + y^2 + 2gx + 2fy + c = 0$, centre $= (-g, -f)$",
+      "solution": "$2g = -6 \\implies g = -3$; $2f = 8 \\implies f = 4$. Centre $= (-g, -f) = (3, -4)$."
+    },
+    {
+      "qNo": 52,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The radius of the circle $x^2 + y^2 - 4x - 6y - 12 = 0$ is:",
+      "options": [
+        "$25$",
+        "$4$",
+        "$\\sqrt{13}$",
+        "$5$"
+      ],
+      "answer": 3,
+      "formula": "$r = \\sqrt{g^2 + f^2 - c}$",
+      "solution": "$g = -2, f = -3, c = -12 \\implies r = \\sqrt{4 + 9 - (-12)} = \\sqrt{25} = 5$. ($25$ is the $r^2$ bait!)"
+    },
+    {
+      "qNo": 53,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The equation of the circle whose endpoints of a diameter are $(1, 2)$ and $(3, 4)$ is:",
+      "options": [
+        "$x^2 + y^2 - 2x - 3y + 11 = 0$",
+        "$x^2 + y^2 - 4x - 6y + 11 = 0$",
+        "$x^2 + y^2 + 4x + 6y + 11 = 0$",
+        "$x^2 + y^2 - 4x - 6y - 11 = 0$"
+      ],
+      "answer": 1,
+      "formula": "$(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0$",
+      "solution": "$(x - 1)(x - 3) + (y - 2)(y - 4) = 0 \\implies x^2 - 4x + 3 + y^2 - 6y + 8 = 0 \\implies x^2 + y^2 - 4x - 6y + 11 = 0$."
+    },
+    {
+      "qNo": 54,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The <strong>power of the point</strong> $(2, 3)$ with respect to the circle $x^2 + y^2 - 4 = 0$ is:",
+      "options": [
+        "$13$",
+        "$17$",
+        "$9$",
+        "$3$"
+      ],
+      "answer": 2,
+      "formula": "Power of point $(x_1, y_1)$ is $S_{11} = x_1^2 + y_1^2 - r^2$",
+      "solution": "$S_{11} = 2^2 + 3^2 - 4 = 4 + 9 - 4 = 9$. ($3$ is $\\sqrt{S_{11}}$, the tangent length trap!)"
+    },
+    {
+      "qNo": 55,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The length of the tangent drawn from the point $(5, 1)$ to the circle $x^2 + y^2 - 10 = 0$ is:",
+      "options": [
+        "$6$",
+        "$\\sqrt{26}$",
+        "$4$",
+        "$16$"
+      ],
+      "answer": 2,
+      "formula": "Length of tangent $= \\sqrt{S_{11}}$",
+      "solution": "$S_{11} = 5^2 + 1^2 - 10 = 16 \\implies \\text{Length} = \\sqrt{16} = 4$."
+    },
+    {
+      "qNo": 56,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 0,
+      "text": "The equation of the tangent to the circle $x^2 + y^2 = 25$ at the point $(3, 4)$ on it is:",
+      "options": [
+        "$3x + 4y = 25$",
+        "$3x - 4y = 25$",
+        "$4x + 3y = 25$",
+        "$3x + 4y = 5$"
+      ],
+      "answer": 0,
+      "formula": "$S_1 = 0 \\implies xx_1 + yy_1 = r^2$",
+      "solution": "Substituting $(3, 4)$ into $xx_1 + yy_1 = 25$ gives $3x + 4y = 25$."
+    },
+    {
+      "qNo": 57,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 1,
+      "text": "If the circles $x^2 + y^2 + 2x + 2ky + 6 = 0$ and $x^2 + y^2 + 2ky + k = 0$ intersect <strong>orthogonally</strong>, then the value of $k$ is:",
+      "options": [
+        "$2$ or $-\\frac{3}{2}$",
+        "$-2$ or $\\frac{3}{2}$",
+        "$1$ or $-3$",
+        "$2$ or $3$"
+      ],
+      "answer": 0,
+      "formula": "Orthogonality condition: $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$",
+      "solution": "Here $g_1=1, f_1=k, c_1=6$ and $g_2=0, f_2=k, c_2=k$. So $0 + 2k^2 = 6 + k \\implies 2k^2 - k - 6 = 0 \\implies (2k+3)(k-2) = 0 \\implies k = 2$ or $-\\frac{3}{2}$."
+    },
+    {
+      "qNo": 58,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 1,
+      "text": "The shortest distance from the point $(10, 0)$ to the circle $x^2 + y^2 - 4x - 5 = 0$ is:",
+      "options": [
+        "$8$",
+        "$5$",
+        "$3$",
+        "$11$"
+      ],
+      "answer": 1,
+      "formula": "Shortest distance $= |CP - r|$",
+      "solution": "Centre $C = (2, 0)$, radius $r = \\sqrt{4 + 0 - (-5)} = 3$. Distance $CP = 10 - 2 = 8$. Shortest distance $= 8 - 3 = 5$. ($8$ is $CP$, $11$ is farthest distance!)"
+    },
+    {
+      "qNo": 59,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 1,
+      "text": "The length of the intercept cut off by the circle $x^2 + y^2 - 6x + 4y + 5 = 0$ on the $x$-axis is:",
+      "options": [
+        "$8$",
+        "$\\sqrt{5}$",
+        "$4$",
+        "$2$"
+      ],
+      "answer": 2,
+      "formula": "$x$-intercept $= 2\\sqrt{g^2 - c}$",
+      "solution": "$g = -3, c = 5 \\implies 2\\sqrt{(-3)^2 - 5} = 2\\sqrt{9 - 5} = 2(2) = 4$. ($2$ is $\\sqrt{g^2-c}$ without the factor of $2$!)"
+    },
+    {
+      "qNo": 60,
+      "subject": "Maths",
+      "chapter": "Circles",
+      "level": 1,
+      "text": "The equation of the <strong>radical axis</strong> (common chord) of the circles $x^2 + y^2 - 2x - 4y + 1 = 0$ and $x^2 + y^2 - 4x - 2y + 3 = 0$ is:",
+      "options": [
+        "$x - y + 1 = 0$",
+        "$2x - 2y + 2 = 0$",
+        "$x - y - 1 = 0$",
+        "$x + y - 1 = 0$"
+      ],
+      "answer": 2,
+      "formula": "Radical axis: $S - S' = 0$",
+      "solution": "$(x^2+y^2-2x-4y+1) - (x^2+y^2-4x-2y+3) = 0 \\implies 2x - 2y - 2 = 0 \\implies x - y - 1 = 0$."
+    }
+  ]
+}
